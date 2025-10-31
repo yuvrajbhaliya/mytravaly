@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "826285024491",
+    "project_id": "mytravaly-80afd",
+    "storage_bucket": "mytravaly-80afd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826285024491:android:8d18b890b0035aace8caae",
+        "android_client_info": {
+          "package_name": "com.myTravaly.app.mytravaly"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "826285024491-t3607kqka2d2p1ltjqmafof29g1fsu5t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myTravaly.app.mytravaly",
+            "certificate_hash": "0e146654808b1b7d15c6386c8059c9198611862b"
+          }
+        },
+        {
+          "client_id": "826285024491-c8utorm4h0s1nlmssdsii9afjo5p917q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVfPez--ti_yEwGS0HzWS0OGgB4bqAnpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "826285024491-c8utorm4h0s1nlmssdsii9afjo5p917q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,50 @@
+buildscript {
+    repositories {
+        google()  // Required for Firebase
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.13.0'  // Ensure this is compatible with your Flutter version
+        classpath 'com.google.gms:google-services:4.4.4' // ✅ Add this line for Firebase
+
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+//subprojects {
+//    project.buildDir = "${rootProject.buildDir}/${project.name}"
+//}
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    afterEvaluate { project ->
+        if (project.hasProperty("android")) {
+            project.android {
+                if (project.android.hasProperty("compileSdkVersion")) {
+                    project.android.compileSdkVersion =
+                        project.hasProperty("flutter") ? flutter.compileSdkVersion : 34
+                }
+                if (project.android.defaultConfig.hasProperty("targetSdkVersion")) {
+                    project.android.defaultConfig.targetSdkVersion = flutter.targetSdkVersion
+                }
+                if (project.android.defaultConfig.hasProperty("minSdkVersion")) {
+                    project.android.defaultConfig.minSdkVersion = flutter.minSdkVersion
+                }
+            }
+        }
+    }
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
